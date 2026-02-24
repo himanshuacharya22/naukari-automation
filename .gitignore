@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+playwright/.auth/
+logs/
+naukri_config.json
+answer_cache.json
+/.vscode
